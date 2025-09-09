@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #9575CD;
+}
+
+main {
+    background: #ffffff;
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #673AB7;
+}
+
+
+.estilo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.estilo-formulario input,
+.estilo-formulario select {
+    width: 100%;
+    padding: 0.8rem;
+
+    font-size: 1rem;
+
+}
+
+.estilo-formulario input:focus,
+.estilo-formulario select:focus {
+    border-color: #673AB7;
+}
+
+.formulario-botao-azul {
+    background: #9575CD;
+    color: #ffffff;
+    padding: 0.8rem;
+    border: none;
+
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.formulario-botao-azul:hover {
+    background: #673AB7;
+}
+
+.estilo-formulario p {
+    color: #9575CD;
+}

@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+:root{
+    
+--Lilas-escuro: #673AB7;
+--Lilas-claro:  #9575CD;
+--Branco: #ffffff;
+
+ --borda: 1px solid var(--cor-cinza);
+    --borda-arredondamento: 2px;
+
+    --tamanho-fonte-lg: 20px;
+    --tamanho-fonte-md: 16px;
+    --tamanho-fonte-sm: 14px;
+}
